@@ -9,7 +9,7 @@ This application was built as part of the **Maspion IT Developer** recruitment t
 ## 🌐 Live Demo & Repository Links
 
 - **Live Demo URL**: `https://github-repo-explorer-rose.vercel.app/`
-- **GitHub Repository**: `https://github.com/Marvel280904/github-repo-explorer.git`
+- **GitHub Repository**: `https://github.com/Marvel280904/github-repo-explorer`
 
 ---
 
