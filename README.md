@@ -8,8 +8,8 @@ This application was built as part of the **Maspion IT Developer** recruitment t
 
 ## 🌐 Live Demo & Repository Links
 
-- **Live Demo URL**: `https://github-repo-explorer.vercel.app` *(Replace with your deployed URL)*
-- **GitHub Repository**: `https://github.com/[YourUsername]/github-repo-explorer`
+- **Live Demo URL**: `https://github-repo-explorer-rose.vercel.app/`
+- **GitHub Repository**: `https://github.com/Marvel280904/github-repo-explorer.git`
 
 ---
 
@@ -73,7 +73,7 @@ Follow these steps to run the application locally on your machine:
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/[YourUsername]/github-repo-explorer.git
+git clone https://github.com/Marvel280904/github-repo-explorer.git
 cd github-repo-explorer
 ```
 
